@@ -1,0 +1,20 @@
+- id: net_ip_forward
+  check: check_sysctl_value
+  parser: sysctl
+  path: etc/sysctl.conf
+  key: net.ipv4.ip_forward
+  value: "0"
+
+- id: kernel_sysrq
+  check: check_sysctl_value
+  parser: sysctl
+  path: etc/sysctl.conf
+  key: kernel.sysrq
+  value: "0"
+
+- id: fs_protected_symlinks
+  check: check_sysctl_value
+  parser: sysctl
+  path: etc/sysctl.conf
+  key: fs.protected_symlinks
+  value: "1"

@@ -1,0 +1,11 @@
+- id: grub_cmdline_audit
+  check: check_grub_contains
+  parser: grub
+  path: etc/default/grub
+  contains: audit=1
+
+- id: cron_path_restrict
+  check: check_cron_path
+  parser: cron
+  path: etc/crontab
+  path_contains: PATH=

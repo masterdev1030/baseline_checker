@@ -1,0 +1,11 @@
+- id: pam_faillock
+  check: check_pam_module
+  parser: pam
+  path: etc/pam.d/system-auth
+  module: pam_faillock
+
+- id: pam_pwquality
+  check: check_pam_module
+  parser: pam
+  path: etc/pam.d/system-password
+  module: pam_pwquality

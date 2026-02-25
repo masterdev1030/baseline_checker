@@ -1,0 +1,13 @@
+- id: sysctl_net_forward
+  check: check_sysctl_value
+  parser: sysctl
+  path: etc/sysctl.d/99-hardening.conf
+  key: net.ipv4.ip_forward
+  value: "0"
+
+- id: sysctl_rp_filter
+  check: check_sysctl_value
+  parser: sysctl
+  path: etc/sysctl.d/99-hardening.conf
+  key: net.ipv4.conf.all.rp_filter
+  value: "1"

@@ -1,0 +1,10 @@
+- id: sudoers_require_passwd
+  check: check_sudoers_nopasswd
+  parser: sudoers
+  path: etc/sudoers
+
+- id: sudoers_defaults
+  check: check_sudoers_has_defaults
+  parser: sudoers
+  path: etc/sudoers
+  default: env_reset

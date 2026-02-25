@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Baseline report</title>
+  <style>
+    body { font-family: sans-serif; margin: 1rem 2rem; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; }
+    th { background: #eee; }
+    .pass { color: green; }
+    .fail { color: red; }
+    h1 { margin-bottom: 0.5rem; }
+    .summary { margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Baseline check report</h1>
+  <div class="summary">
+    Total: {{ total }} — Passed: {{ passed }} — Failed: {{ failed }}
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Rule</th>
+        <th>Pass</th>
+        <th>Message</th>
+        <th>Path</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in results %}
+      <tr>
+        <td>{{ r.rule_id }}</td>
+        <td class="{{ 'pass' if r.passed else 'fail' }}">{{ 'yes' if r.passed else 'no' }}</td>
+        <td>{{ r.message }}</td>
+        <td>{{ r.path or '' }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>

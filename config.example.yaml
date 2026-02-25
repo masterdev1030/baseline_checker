@@ -1,0 +1,5 @@
+# optional: point at rule dirs or single rule file
+rules_dirs: []
+rule_files: []
+# where to write reports if not passed via CLI
+output_dir: ./reports

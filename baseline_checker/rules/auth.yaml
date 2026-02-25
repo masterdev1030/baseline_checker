@@ -1,0 +1,17 @@
+- id: pam_tally2
+  check: check_pam_module
+  parser: pam
+  path: etc/pam.d/login
+  module: pam_tally2
+
+- id: pam_unix_required
+  check: check_pam_module
+  parser: pam
+  path: etc/pam.d/system-auth
+  module: pam_unix
+
+- id: pam_deny
+  check: check_pam_module
+  parser: pam
+  path: etc/pam.d/sshd
+  module: pam_deny

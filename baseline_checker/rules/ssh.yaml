@@ -1,0 +1,20 @@
+- id: sshd_protocol
+  check: check_ssh_option
+  parser: ssh
+  path: etc/ssh/sshd_config
+  option: Protocol
+  value: "2"
+
+- id: sshd_permit_root
+  check: check_ssh_option
+  parser: ssh
+  path: etc/ssh/sshd_config
+  option: PermitRootLogin
+  value: "no"
+
+- id: sshd_x11
+  check: check_ssh_option
+  parser: ssh
+  path: etc/ssh/sshd_config
+  option: X11Forwarding
+  value: "no"

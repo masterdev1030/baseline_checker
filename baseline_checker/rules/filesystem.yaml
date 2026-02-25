@@ -1,0 +1,13 @@
+- id: fstab_noauto_tmp
+  check: check_fstab_option
+  parser: fstab
+  path: etc/fstab
+  option: noauto
+
+- id: limits_nofile
+  check: check_limits_domain
+  parser: limits
+  path: etc/security/limits.conf
+  domain: "*"
+  item: nofile
+  value: "65535"

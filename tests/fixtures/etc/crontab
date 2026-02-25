@@ -1,0 +1,4 @@
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin
+MAILTO=root
+0 * * * * root echo test

@@ -1,0 +1,13 @@
+- id: grub_timeout
+  check: check_grub_setting
+  parser: grub
+  path: etc/default/grub
+  key: GRUB_TIMEOUT
+  value: "5"
+
+- id: grub_cmdline_linux
+  check: check_grub_setting
+  parser: grub
+  path: etc/default/grub
+  key: GRUB_CMDLINE_LINUX_DEFAULT
+  value: "quiet"

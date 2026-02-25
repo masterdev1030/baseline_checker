@@ -1,0 +1,11 @@
+- id: sshd_config_exists
+  check: check_exists
+  path: etc/ssh/sshd_config
+
+- id: pam_d_login_exists
+  check: check_exists
+  path: etc/pam.d/login
+
+- id: sysctl_conf_not_empty
+  check: check_not_empty
+  path: etc/sysctl.conf
